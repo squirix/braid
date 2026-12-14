@@ -21,7 +21,7 @@
         <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364"/>
         <PackageVersion Include="StyleCopNext.Analyzers" Version="1.0.14"/>
         <PackageVersion Include="ZeroAlloc.Analyzers" Version="1.13.2"/>
-        <PackageVersion Include="squirix.analyzers" Version="0.1.18"/>
+        <PackageVersion Include="squirix.analyzers" Version="0.1.19"/>
         <PackageVersion Include="JetBrains.Annotations" Version="2026.2.0"/>
     </ItemGroup>
 
