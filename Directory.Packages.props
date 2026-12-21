@@ -17,7 +17,7 @@
         <PackageVersion Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0"/>
         <PackageVersion Include="Microsoft.CodeAnalysis.NetAnalyzers" Version="$(NetAnalyzersNet10Version)"/>
         <PackageVersion Include="Microsoft.VisualStudio.Threading.Analyzers" Version="18.13.4"/>
-        <PackageVersion Include="Roslynator.Analyzers" Version="5.0.1"/>
+        <PackageVersion Include="Roslynator.Analyzers" Version="5.1.0"/>
         <PackageVersion Include="SonarAnalyzer.CSharp" Version="10.38.0.16364"/>
         <PackageVersion Include="StyleCopNext.Analyzers" Version="1.0.14"/>
         <PackageVersion Include="ZeroAlloc.Analyzers" Version="1.13.2"/>
